@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Imię trenera: zmieniasz tutaj i w script.js → CONFIG.name -->
+  <title>Kalistenika z Szymonem – trening personalny</title>
+  <meta name="description" content="Trening personalny kalisteniki. Zbuduj siłę i naucz się kontrolować ruch – od podstaw albo pod konkretny element.">
+  <meta name="theme-color" content="#0c0d0b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Kalistenika z <span data-name>Szymonem</span></a>
+      <!-- Menu: na komputerze lista w nagłówku, na telefonie <details> (działa bez JavaScriptu) -->
+      <nav class="nav-desktop" aria-label="Główna nawigacja">
+        <ul>
+          <li><a href="index.html" aria-current="page">Start</a></li>
+          <li><a href="o-mnie.html">O mnie</a></li>
+          <li><a href="wspolpraca.html">Współpraca</a></li>
+          <li><a class="btn btn-primary btn-small" href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+      <details class="nav-mobile">
+        <summary><span class="burger" aria-hidden="true"></span><span class="visually-hidden">Menu</span></summary>
+        <nav aria-label="Menu">
+          <ul>
+            <li><a href="index.html" aria-current="page">Start</a></li>
+            <li><a href="o-mnie.html">O mnie</a></li>
+            <li><a href="wspolpraca.html">Współpraca</a></li>
+            <li><a class="btn btn-primary btn-block" href="#kontakt">Kontakt</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Trener personalny kalisteniki</p>
+          <h1>Zbuduj siłę. <span class="accent">Naucz się kontrolować ruch.</span></h1>
+          <p class="lead">Trening z ciężarem własnego ciała – od pierwszego zwisu na drążku do elementów, które wymagają siły, techniki i cierpliwości.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#kontakt">Zapytaj o trening</a>
+            <a class="btn btn-ghost" href="#umiejetnosci">Zobacz, co potrafię</a>
+          </div>
+        </div>
+
+        <figure class="path-figure" aria-labelledby="path-caption">
+          <svg class="path-svg" viewBox="0 0 600 420" role="img" aria-labelledby="path-title path-desc">
+            <title id="path-title">Droga od podstaw do umiejętności</title>
+            <desc id="path-desc">Linia wznosi się przez kolejne etapy: zwis, pompki, podciąganie, dipy, aż do zaawansowanego elementu.</desc>
+            <g class="grid-lines" aria-hidden="true">
+              <line x1="0" y1="380" x2="600" y2="380"/>
+              <line x1="0" y1="280" x2="600" y2="280"/>
+              <line x1="0" y1="180" x2="600" y2="180"/>
+              <line x1="0" y1="80" x2="600" y2="80"/>
+            </g>
+            <path class="path-track" d="M40 370 C 110 370, 120 320, 165 310 S 240 265, 280 248 S 360 190, 395 172 S 470 110, 505 92 S 548 58, 560 50"/>
+            <path class="path-line" pathLength="1" d="M40 370 C 110 370, 120 320, 165 310 S 240 265, 280 248 S 360 190, 395 172 S 470 110, 505 92 S 548 58, 560 50"/>
+            <g class="milestones">
+              <g class="ms" style="--i:0"><circle cx="40" cy="370" r="7"/><text x="40" y="404" text-anchor="start">Zwis</text></g>
+              <g class="ms" style="--i:1"><circle cx="165" cy="310" r="7"/><text x="165" y="344" text-anchor="middle">Pompki</text></g>
+              <g class="ms" style="--i:2"><circle cx="280" cy="248" r="7"/><text x="280" y="282" text-anchor="middle">Podciąganie</text></g>
+              <g class="ms" style="--i:3"><circle cx="395" cy="172" r="7"/><text x="395" y="206" text-anchor="middle">Dipy</text></g>
+              <g class="ms ms-goal" style="--i:4"><circle cx="560" cy="50" r="11"/><text x="548" y="26" text-anchor="end">Twoja umiejętność</text></g>
+            </g>
+          </svg>
+          <figcaption id="path-caption">Od prostych podstaw do zaawansowanego elementu – krok po kroku.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CO POTRAFIĘ -->
+    <section class="section" id="umiejetnosci" aria-labelledby="skills-title">
+      <div class="wrap">
+        <p class="eyebrow">Umiejętności trenera</p>
+        <h2 id="skills-title">Co potrafię</h2>
+        <p class="section-lead">Trzy elementy, które mam opanowane – i których uczę krok po kroku.</p>
+
+        <div class="skills">
+          <!-- Nagrania podmieniasz w script.js → CONFIG.videos -->
+          <article class="skill-card is-typo" data-skill="handstand">
+            <div class="skill-media" data-media></div>
+            <div class="skill-body">
+              <span class="skill-num" aria-hidden="true">01</span>
+              <h3>Press to handstand</h3>
+              <p>Wejście do stania na rękach siłą i kontrolą.</p>
+            </div>
+          </article>
+          <article class="skill-card is-typo" data-skill="muscleup">
+            <div class="skill-media" data-media></div>
+            <div class="skill-body">
+              <span class="skill-num" aria-hidden="true">02</span>
+              <h3>Muscle-up</h3>
+              <p>Płynne przejście znad zwisu do podporu na drążku.</p>
+            </div>
+          </article>
+          <article class="skill-card is-typo" data-skill="frontlever">
+            <div class="skill-media" data-media></div>
+            <div class="skill-body">
+              <span class="skill-num" aria-hidden="true">03</span>
+              <h3>Straddle front lever</h3>
+              <p>Utrzymanie ciała poziomo w zwisie z nogami w rozkroku.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section class="section section-alt" id="oferta" aria-labelledby="offer-title">
+      <div class="wrap">
+        <p class="eyebrow">Oferta</p>
+        <h2 id="offer-title">Wybierz, od czego zaczynasz</h2>
+
+        <div class="offer-grid">
+          <article class="offer-card">
+            <span class="offer-tag">Ścieżka A</span>
+            <h3>Zaczynam od podstaw</h3>
+            <p>Dla osób, które dopiero zaczynają albo wracają po przerwie. Budujemy fundament: siłę chwytu, stabilny tułów, pompki, podciąganie i dipy wykonywane z pełną kontrolą.</p>
+            <ul class="ticks">
+              <li>nauka poprawnej techniki podstawowych ćwiczeń</li>
+              <li>stopniowanie trudności dopasowane do Twojego poziomu</li>
+              <li>plan, który możesz realizować także samodzielnie</li>
+            </ul>
+            <button class="btn btn-primary btn-block" type="button" data-choose="podstawy">Wybieram tę ścieżkę</button>
+          </article>
+
+          <article class="offer-card">
+            <span class="offer-tag">Ścieżka B</span>
+            <h3>Pracuję nad konkretnym elementem</h3>
+            <p>Dla osób, które mają podstawy i chcą opanować wybraną umiejętność – na przykład stanie na rękach, muscle-up albo front lever.</p>
+            <ul class="ticks">
+              <li>rozbicie elementu na etapy i ćwiczenia prowadzące</li>
+              <li>praca nad słabymi ogniwami: siłą, mobilnością, techniką</li>
+              <li>regularne sprawdzanie, co działa, a co trzeba zmienić</li>
+            </ul>
+            <button class="btn btn-primary btn-block" type="button" data-choose="element">Wybieram tę ścieżkę</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PIERWSZE SPOTKANIE -->
+    <section class="section" id="pierwsze-spotkanie" aria-labelledby="first-title">
+      <div class="wrap">
+        <p class="eyebrow">Jak zaczynamy</p>
+        <h2 id="first-title">Pierwsze spotkanie</h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Rozmowa o celu</h3>
+            <p>Mówisz, co chcesz osiągnąć, ile masz czasu na trening i czy coś Cię ogranicza – np. kontuzje albo sprzęt.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Sprawdzenie obecnego poziomu</h3>
+            <p>Kilka prostych prób: zwis, pompki, podciąganie, podpór, mobilność barków i bioder. Bez testów na wyczerpanie.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Dobór dalszej pracy</h3>
+            <p>Ustalamy kolejne kroki: od czego zaczynamy, jak często trenujemy i jak będziemy sprawdzać postępy.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SZCZEGÓŁY: lokalizacja, ceny, online – pokazywane dopiero po uzupełnieniu CONFIG.details w script.js -->
+    <section class="section section-alt" id="szczegoly" aria-labelledby="details-title" hidden>
+      <div class="wrap">
+        <p class="eyebrow">Praktycznie</p>
+        <h2 id="details-title">Gdzie i za ile</h2>
+        <div class="details-grid" data-details></div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="section section-contact" id="kontakt" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div class="contact-intro">
+          <p class="eyebrow">Kontakt</p>
+          <h2 id="contact-title">Zapytaj o trening</h2>
+          <p>Napisz kilka słów o sobie i swoim celu. Odezwę się, żeby umówić pierwsze spotkanie.</p>
+          <p class="contact-direct" data-contact-direct hidden>
+            Wolisz bezpośrednio? <a class="link" data-contact-link href="#">Napisz do mnie</a>
+          </p>
+          <p class="demo-note"><strong>Wersja demonstracyjna:</strong> formularz sprawdza pola i pokazuje podgląd zgłoszenia, ale niczego nie wysyła.</p>
+        </div>
+
+        <div class="form-panel">
+          <form class="form" id="lead-form" novalidate>
+            <div class="field">
+              <label for="f-name">Imię</label>
+              <input id="f-name" name="name" type="text" autocomplete="given-name" required minlength="2" maxlength="60" aria-describedby="e-name">
+              <p class="error" id="e-name" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-contact">E-mail lub telefon</label>
+              <input id="f-contact" name="contact" type="text" autocomplete="email" inputmode="email" required maxlength="100" aria-describedby="h-contact e-contact">
+              <p class="hint" id="h-contact">Np. ania@przyklad.pl albo 600 100 200</p>
+              <p class="error" id="e-contact" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-level">Obecny poziom</label>
+              <select id="f-level" name="level" required aria-describedby="e-level">
+                <option value="">Wybierz…</option>
+                <option value="start">Zaczynam od zera</option>
+                <option value="basic">Robię pierwsze pompki i podciągnięcia</option>
+                <option value="mid">Mam solidne podstawy</option>
+                <option value="adv">Trenuję elementy zaawansowane</option>
+              </select>
+              <p class="error" id="e-level" aria-live="polite"></p>
+            </div>
+
+            <fieldset class="field">
+              <legend>Czego szukasz?</legend>
+              <div class="choice-row">
+                <label class="choice">
+                  <input type="radio" name="path" value="podstawy" required aria-describedby="e-path">
+                  <span>Zaczynam od podstaw</span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="path" value="element" aria-describedby="e-path">
+                  <span>Pracuję nad konkretnym elementem</span>
+                </label>
+              </div>
+              <p class="error" id="e-path" aria-live="polite"></p>
+            </fieldset>
+
+            <div class="field">
+              <label for="f-goal">Cel treningowy</label>
+              <textarea id="f-goal" name="goal" rows="4" required minlength="10" maxlength="600" aria-describedby="h-goal e-goal"></textarea>
+              <p class="hint" id="h-goal">Np. „Chcę zrobić pierwsze podciągnięcie” albo „Pracuję nad muscle-upem”. <span data-counter>0</span>/600</p>
+              <p class="error" id="e-goal" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label class="choice choice-check">
+                <input type="checkbox" name="consent" required aria-describedby="e-consent">
+                <span>Zgadzam się na kontakt w sprawie tego zgłoszenia.</span>
+              </label>
+              <p class="error" id="e-consent" aria-live="polite"></p>
+            </div>
+
+            <button class="btn btn-primary btn-block" type="submit">Pokaż podgląd zgłoszenia</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="preview" id="preview" hidden tabindex="-1" aria-labelledby="preview-title">
+            <h3 id="preview-title">Podgląd zgłoszenia</h3>
+            <p class="preview-note">To tylko podgląd – w wersji demonstracyjnej nic nie zostało wysłane.</p>
+            <dl class="preview-list" data-preview></dl>
+            <div class="preview-actions">
+              <button class="btn btn-ghost" type="button" data-edit>Popraw dane</button>
+              <button class="btn btn-ghost" type="button" data-copy>Kopiuj treść</button>
+              <a class="btn btn-primary" data-mail hidden href="#">Wyślij e-mailem</a>
+            </div>
+            <p class="form-status" data-copy-status role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Kalistenika z <span data-name>Szymonem</span> · <span data-year>2026</span></p>
+      <nav class="footer-nav" aria-label="Stopka">
+        <a href="o-mnie.html">O mnie</a>
+        <a href="wspolpraca.html">Współpraca</a>
+        <a class="link" href="#top">Wróć na górę</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

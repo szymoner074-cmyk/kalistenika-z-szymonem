@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O mnie – Kalistenika z Szymonem</title>
+  <meta name="description" content="Cześć, jestem Szymon. W kalistenice skupiam się na sile, technice i kontroli ruchu.">
+  <meta name="theme-color" content="#0c0d0b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Kalistenika z <span data-name>Szymonem</span></a>
+      <nav class="nav-desktop" aria-label="Główna nawigacja">
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="o-mnie.html" aria-current="page">O mnie</a></li>
+          <li><a href="wspolpraca.html">Współpraca</a></li>
+          <li><a class="btn btn-primary btn-small" href="index.html#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+      <details class="nav-mobile">
+        <summary><span class="burger" aria-hidden="true"></span><span class="visually-hidden">Menu</span></summary>
+        <nav aria-label="Menu">
+          <ul>
+            <li><a href="index.html">Start</a></li>
+            <li><a href="o-mnie.html" aria-current="page">O mnie</a></li>
+            <li><a href="wspolpraca.html">Współpraca</a></li>
+            <li><a class="btn btn-primary btn-block" href="index.html#kontakt">Kontakt</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" id="top">
+      <div class="wrap">
+        <p class="eyebrow">O mnie</p>
+        <h1>Cześć, jestem <span class="accent">Szymon</span></h1>
+        <svg class="page-line" viewBox="0 0 600 60" aria-hidden="true" focusable="false">
+          <path class="path-track" d="M6 54 C 120 54, 160 40, 240 34 S 420 14, 594 6"/>
+          <path class="path-line" pathLength="1" d="M6 54 C 120 54, 160 40, 240 34 S 420 14, 594 6"/>
+        </svg>
+        <div class="prose">
+          <p class="lead">W kalistenice najbardziej lubię to, że każdy trudny element da się rozłożyć na mniejsze kroki. Skupiam się na sile, technice i kontroli ruchu. Jeśli dopiero zaczynasz albo masz już konkretny cel, najpierw ustalimy, co potrafisz teraz i nad czym warto popracować.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="about-skills-title">
+      <div class="wrap">
+        <h2 id="about-skills-title">Co potrafię</h2>
+        <div class="skills">
+          <!-- Nagrania podmieniasz w script.js → CONFIG.videos (te same co na stronie głównej) -->
+          <article class="skill-card is-typo" data-skill="handstand">
+            <div class="skill-media" data-media></div>
+            <div class="skill-body">
+              <span class="skill-num" aria-hidden="true">01</span>
+              <h3>Press to handstand</h3>
+              <p>Wejście do stania na rękach bez wybicia.</p>
+            </div>
+          </article>
+          <article class="skill-card is-typo" data-skill="muscleup">
+            <div class="skill-media" data-media></div>
+            <div class="skill-body">
+              <span class="skill-num" aria-hidden="true">02</span>
+              <h3>Muscle-up</h3>
+              <p>Przejście ze zwisu do podporu nad drążkiem.</p>
+            </div>
+          </article>
+          <article class="skill-card is-typo" data-skill="frontlever">
+            <div class="skill-media" data-media></div>
+            <div class="skill-body">
+              <span class="skill-num" aria-hidden="true">03</span>
+              <h3>Straddle front lever</h3>
+              <p>Utrzymanie ciała poziomo w zwisie z nogami w rozkroku.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <nav class="section page-next" aria-label="Przejdź dalej">
+      <div class="wrap cta-actions">
+        <a class="btn btn-primary" href="wspolpraca.html">Zobacz, jak wygląda współpraca</a>
+        <a class="btn btn-ghost" href="index.html">Wróć na stronę główną</a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Kalistenika z <span data-name>Szymonem</span> · <span data-year>2026</span></p>
+      <nav class="footer-nav" aria-label="Stopka">
+        <a href="index.html">Start</a>
+        <a href="wspolpraca.html">Współpraca</a>
+        <a class="link" href="#top">Wróć na górę</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
